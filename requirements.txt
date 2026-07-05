@@ -1,0 +1,29 @@
+# ── Core LangChain ────────────────────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+
+# ── LLM Providers (keep all three — user can use whichever key they have) ─────
+langchain-mistralai
+langchain-groq
+langchain-google-genai
+
+# ── Embeddings ────────────────────────────────────────────────────────────────
+langchain-huggingface
+sentence-transformers
+
+# ── Vector Database ───────────────────────────────────────────────────────────
+langchain-chroma
+chromadb
+
+# ── Document Loaders ──────────────────────────────────────────────────────────
+pypdf                  # PDF
+docx2txt               # DOCX / DOC
+unstructured           # PPTX + generic fallback
+python-pptx            # PPTX support for unstructured
+
+# ── App UI ────────────────────────────────────────────────────────────────────
+streamlit
+
+# ── Environment ───────────────────────────────────────────────────────────────
+python-dotenv
